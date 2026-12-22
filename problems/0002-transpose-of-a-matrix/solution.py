@@ -10,5 +10,15 @@ def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
         The transposed matrix of shape (n, m)
     """
     # Your code here
-    an=np.asarray(a,dtype=float)
-    return an.T.tolist()
+    m=len(a)
+    n=len(a[0])
+
+    l=np.zeros((n,m),dtype=float)
+
+    for i in range(m):
+        for j in range(n):
+            l[j][i]=a[i][j]
+
+    return l.tolist()
+
+
